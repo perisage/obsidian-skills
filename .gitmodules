@@ -1,0 +1,6 @@
+[submodule "axton-obsidian-visual-skills"]
+	path = axton-obsidian-visual-skills
+	url = git@github.com:axtonliu/axton-obsidian-visual-skills.git
+[submodule "obsidian-skills"]
+	path = obsidian-skills
+	url = git@github.com:obsidianmd/obsidian-skills.git

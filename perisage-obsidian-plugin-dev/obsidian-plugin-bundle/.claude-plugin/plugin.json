@@ -1,0 +1,8 @@
+{
+  "name": "obsidian-plugin-skills",
+  "version": "1.0.0",
+  "description": "Obsidian community plugin development skills: release and review gate (pre-flight + CSS lint), coding conventions, and performance audit.",
+  "author": {
+    "name": "PeriSage"
+  }
+}
